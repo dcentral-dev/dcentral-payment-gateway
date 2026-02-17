@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-payment-gateway:
+    build: ..
+    image: dcentral-payment-gateway:latest
+    container_name: dcentral-payment-gateway-lan
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
